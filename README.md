@@ -1,17 +1,42 @@
-# suta_coffee
+# SUTA COFFEE ☕
 
-A new Flutter project.
+Aplikasi pemesanan kopi berbasis mobile yang dikembangkan menggunakan Flutter sebagai proyek UAS Pemrograman Mobile.
 
-## Getting Started
+## Identitas Pengembang
+- **Nama:** Ade Riska Febriyanti
+- **NIM:** 701240081
+- **Program Studi:** Sistem Informasi
+- **Kelas:** SI 5C
+- **Universitas:** UIN Sulthan Thaha Saifuddin Jambi
 
-This project is a starting point for a Flutter application.
+## Deskripsi Aplikasi
+SUTA COFFEE merupakan aplikasi pemesanan minuman yang menyediakan katalog menu, keranjang pesanan, checkout, dan riwayat pesanan.
 
-A few resources to get you started if this is your first Flutter project:
+## Fitur Aplikasi
+1. Menampilkan daftar menu dan harga.
+2. Menambahkan produk ke keranjang.
+3. Mengubah dan menghapus pesanan.
+4. Melakukan checkout pesanan.
+5. Menyimpan riwayat pesanan menggunakan SQLite.
+6. Mengelola state aplikasi menggunakan Provider.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Teknologi yang Digunakan
+- Flutter
+- Dart
+- SQLite
+- Provider
+- Visual Studio Code
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Menjalankan Aplikasi
+1. Clone repository.
+2. Jalankan `flutter pub get`.
+3. Jalankan `flutter run`.
+
+## Screenshot Aplikasi
+Screenshot aplikasi akan ditambahkan pada bagian ini.
+
+## Download APK
+Link APK akan ditambahkan setelah proses upload selesai.
+
+## Video Presentasi
+Link video presentasi akan ditambahkan setelah video selesai dibuat.
