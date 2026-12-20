@@ -50,7 +50,8 @@ SUTA COFFEE merupakan aplikasi pemesanan minuman yang menyediakan katalog menu, 
 ![Edit Pesanan](screenshots/hapus_pesanan.png)
 
 ## Download APK
-Link APK akan ditambahkan setelah proses upload selesai.
+
+[Download SUTA COFFEE v1.0.0](https://github.com/riccaantt/suta-coffee/releases/download/v1.0.0/SutaCoffee_701240081_v1.0.0.apk)
 
 ## Video Presentasi
 Link video presentasi akan ditambahkan setelah video selesai dibuat.
