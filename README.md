@@ -33,7 +33,21 @@ SUTA COFFEE merupakan aplikasi pemesanan minuman yang menyediakan katalog menu, 
 3. Jalankan `flutter run`.
 
 ## Screenshot Aplikasi
-Screenshot aplikasi akan ditambahkan pada bagian ini.
+
+### Halaman Menu
+![Halaman Menu](screenshots/home.png)
+
+### Halaman Keranjang
+![Halaman Keranjang](screenshots/keranjang.png)
+
+### Halaman Checkout
+![Halaman Checkout](screenshots/chekout.png)
+
+### Halaman Riwayat
+![Halaman Riwayat](screenshots/riwayat_pesanan.png)
+
+### Edit Pesanan
+![Edit Pesanan](screenshots/hapus_pesanan.png)
 
 ## Download APK
 Link APK akan ditambahkan setelah proses upload selesai.
